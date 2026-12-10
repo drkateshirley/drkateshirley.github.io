@@ -176,24 +176,16 @@
       margin-bottom: 0.4rem;
     }
 
-    .challenges-layout {
-      display: grid;
-      grid-template-columns: 1.2fr 1fr;
-      align-items: center;
-      gap: 1.5rem;
-      margin-top: 0.8rem;
-      margin-bottom: 1.5rem;
+    .approach-section {
+      display: flow-root;
     }
 
-    .challenges-layout .assessment-list {
-      margin-top: 0;
-      margin-bottom: 0;
-    }
-
-    .labyrinth-photo {
-      display: block;
-      width: 100%;
+    .approach-photo {
+      float: right;
+      width: 45%;
       height: auto;
+      margin: 0.3rem 0 1rem 1.5rem;
+      display: block;
     }
 
     .contact-details {
@@ -230,9 +222,10 @@
     }
 
     @media (max-width: 600px) {
-      .challenges-layout {
-        grid-template-columns: 1fr;
-        gap: 1.2rem;
+      .approach-photo {
+        float: none;
+        width: 100%;
+        margin: 0 0 1.2rem;
       }
     }
 
@@ -294,26 +287,14 @@
         having difficulty with:
       </p>
 
-      <div class="challenges-layout">
-
-        <ul class="assessment-list">
-          <li>Staying focused or following conversations</li>
-          <li>Learning and remembering new information</li>
-          <li>Keeping track of appointments, medications, and tasks</li>
-          <li>Planning, staying organized, or managing daily routines</li>
-          <li>Solving problems and managing competing demands</li>
-          <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
-        </ul>
-
-        <img
-          src="/Farm_Labyrinth.png"
-          alt="A winding stone labyrinth in a grassy clearing surrounded by trees and wildflowers"
-          class="labyrinth-photo"
-          loading="lazy"
-          decoding="async"
-        >
-
-      </div>
+      <ul class="assessment-list">
+        <li>Staying focused or following conversations</li>
+        <li>Learning and remembering new information</li>
+        <li>Keeping track of appointments, medications, and tasks</li>
+        <li>Planning, staying organized, or managing daily routines</li>
+        <li>Solving problems and managing competing demands</li>
+        <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
+      </ul>
 
       <p class="intro">
         Cognitive functioning is closely connected to other aspects of your health and well-being. We will take a whole-person approach, considering how sleep, stress, mood, physical health, and daily routines influence your cognition.
@@ -349,8 +330,16 @@
       </p>
     </section>
 
-    <section>
+    <section class="approach-section">
       <h2>My Approach</h2>
+
+      <img
+        src="/Farm_Labyrinth.png"
+        alt="A stone labyrinth in a grassy clearing surrounded by trees and wildflowers"
+        class="approach-photo"
+        loading="lazy"
+        decoding="async"
+      >
 
       <p class="intro">
         My approach is informed by Compensatory Cognitive Training
