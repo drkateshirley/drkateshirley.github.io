@@ -1,329 +1,427 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>Cognitive Rehabilitation in Portland, OR | Kate Shirley, PhD</title>
+  <title>Cognitive Rehabilitation in Portland, OR | Kate Shirley, PhD</title>
 
-<meta name="description" content="Individual cognitive rehabilitation for memory, attention, and executive functioning. Informed by CCT, CogSMART, and cognitive rehabilitation research. In-person in Portland, Oregon and telehealth throughout Oregon and Washington.">
+  <meta name="description" content="Individual cognitive rehabilitation for memory, attention, and executive functioning in adults with neurological conditions, mild cognitive impairment, Parkinson's disease, brain injury, and other health conditions. Portland, Oregon and telehealth in Oregon and Washington.">
 
-<link rel="canonical" href="https://drkateshirley.com/cognitive-rehabilitation">
+  <meta name="author" content="Kate Shirley, Ph.D.">
+  <meta name="robots" content="index, follow">
 
-<style>
-* {
-  box-sizing: border-box;
-}
+  <link rel="canonical" href="https://drkateshirley.com/cognitive-rehabilitation">
 
-body {
-  margin: 0;
-  background: #faf9f6;
-  color: #30332f;
-  font: 18px/1.65 system-ui, sans-serif;
-}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Cognitive Rehabilitation | Kate Shirley, PhD">
+  <meta property="og:description" content="Individual cognitive rehabilitation informed by CCT and CogSMART, with an emphasis on practical strategies and everyday functioning.">
+  <meta property="og:url" content="https://drkateshirley.com/cognitive-rehabilitation">
+  <meta property="og:image" content="https://drkateshirley.com/bwphoto.jpg">
 
-header, main, footer {
-  max-width: 800px;
-  margin: auto;
-  padding: 24px;
-}
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://drkateshirley.com/cognitive-rehabilitation#service",
+    "name": "Individual Cognitive Rehabilitation",
+    "serviceType": "Cognitive rehabilitation",
+    "url": "https://drkateshirley.com/cognitive-rehabilitation",
+    "description": "Individual cognitive rehabilitation informed by Compensatory Cognitive Training and CogSMART, addressing memory, attention, executive functioning, and everyday functioning.",
+    "provider": {
+      "@type": "ProfessionalService",
+      "@id": "https://drkateshirley.com/clinical#practice",
+      "name": "Kate Shirley, Ph.D.",
+      "url": "https://drkateshirley.com/clinical",
+      "telephone": "+1-503-395-8453",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Portland",
+        "addressRegion": "OR",
+        "addressCountry": "US"
+      }
+    },
+    "areaServed": [
+      {
+        "@type": "State",
+        "name": "Oregon"
+      },
+      {
+        "@type": "State",
+        "name": "Washington"
+      }
+    ]
+  }
+  </script>
 
-header {
-  border-bottom: 1px solid #ddd;
-}
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
 
-nav {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 12px 22px;
-  font-size: 15px;
-}
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
 
-a {
-  color: #365c50;
-  text-underline-offset: 4px;
-}
+    :root {
+      --bg: #f7f5f0;
+      --text: #1a1a1a;
+      --muted: #666;
+      --accent: #2a2a2a;
+      --rule: #ccc;
+      --link: #1a1a1a;
+    }
 
-h1, h2 {
-  font-family: Georgia, serif;
-  font-weight: normal;
-  line-height: 1.25;
-}
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'EB Garamond', Georgia, serif;
+      font-size: 18px;
+      line-height: 1.7;
+      padding: 4rem 2rem 6rem;
+      max-width: 720px;
+      margin: 0 auto;
+    }
 
-h1 {
-  font-size: clamp(34px, 6vw, 48px);
-  margin-bottom: 12px;
-}
+    a {
+      color: var(--link);
+      text-decoration: none;
+      border-bottom: 1px solid var(--rule);
+      transition: border-color 0.2s;
+    }
 
-h2 {
-  font-size: 27px;
-  margin-top: 32px;
-  margin-bottom: 12px;
-}
+    a:hover {
+      border-color: var(--text);
+    }
 
-p {
-  margin: 0 0 16px;
-}
+    header {
+      margin-bottom: 3.5rem;
+    }
 
-li {
-  margin-bottom: 10px;
-}
+    header h1 {
+      font-size: 1.6rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin-bottom: 0.3rem;
+    }
 
-ul {
-  padding-left: 24px;
-}
+    .tagline {
+      font-style: italic;
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 1.2rem;
+    }
 
-.intro {
-  font-size: 21px;
-}
+    nav.pages {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72em;
+      color: var(--muted);
+      margin-bottom: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.2rem;
+    }
 
-.name {
-  font-family: Georgia, serif;
-  font-size: 25px;
-  margin-bottom: 12px;
-}
+    nav.pages a {
+      color: var(--muted);
+      border-bottom-color: transparent;
+    }
 
-footer {
-  font-size: 14px;
-  border-top: 1px solid #ddd;
-}
+    nav.pages a:hover {
+      color: var(--text);
+      border-color: var(--muted);
+    }
 
-details {
-  margin: 28px 0;
-  font-size: 16px;
-}
+    nav.pages a.current {
+      color: var(--text);
+      border-bottom-color: var(--text);
+    }
 
-summary {
-  cursor: pointer;
-}
+    section {
+      margin-bottom: 3rem;
+    }
 
-a:focus-visible, summary:focus-visible {
-  outline: 3px solid #365c50;
-  outline-offset: 4px;
-}
-</style>
+    h2 {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68em;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 1rem;
+      padding-bottom: 0.4rem;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    .intro {
+      font-size: 1.15rem;
+      line-height: 1.75;
+    }
+
+    p + p {
+      margin-top: 1rem;
+    }
+
+    .assessment-list {
+      margin-left: 1.4rem;
+      font-size: 1.05rem;
+      line-height: 1.9;
+      margin-top: 0.8rem;
+      margin-bottom: 1rem;
+    }
+
+    .assessment-list li {
+      margin-bottom: 0.4rem;
+    }
+
+    .contact-details {
+      margin-top: 1.5rem;
+    }
+
+    .pt-verification {
+      margin-top: 1.5rem;
+      text-align: left;
+    }
+
+    .practice-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
+    }
+
+    .privacy-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.2rem;
+    }
+
+    a:focus-visible {
+      outline: 2px solid var(--muted);
+      outline-offset: 4px;
+    }
+
+    footer {
+      margin-top: 5rem;
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.62em;
+      color: var(--muted);
+    }
+
+    @media (max-width: 480px) {
+      body {
+        padding: 2.5rem 1.25rem 4rem;
+      }
+
+      header {
+        margin-bottom: 2.5rem;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-<header>
-  <div class="name">Kate Shirley, PhD</div>
+  <header>
+    <h1>Kate Shirley, Ph.D.</h1>
 
-  <nav aria-label="Main navigation">
-    <a href="/">Home</a>
-    <a href="/clinical">Clinical Practice</a>
-    <a href="/cognitive-rehabilitation" aria-current="page">Cognitive Rehabilitation</a>
-    <a href="/research">Research</a>
-  </nav>
-</header>
+    <p class="tagline">
+      Licensed Psychologist and Clinician-Scientist<br>
+      Portland, Oregon
+    </p>
 
-<main>
+    <nav class="pages" aria-label="Main navigation">
+      <a href="/">Home</a>
+      <a href="/clinical">Psychotherapy</a>
+      <a href="/cognitive-rehabilitation" class="current" aria-current="page">Cognitive Rehabilitation</a>
+      <a href="/research">Research</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
 
-<h1>Cognitive Rehabilitation</h1>
+  <main>
 
-<p class="intro">
-  Practical tools for managing cognitive changes
-  and supporting everyday functioning.
-</p>
+    <section>
+      <h2>Cognitive Rehabilitation</h2>
 
-<p>
-  Cognitive rehabilitation helps you better
-  understand your thinking abilities, build on
-  your strengths, and develop strategies for
-  managing cognitive difficulties in daily life.
-</p>
+      <p class="intro">
+        Changes in memory, attention, and thinking can make everyday
+        life more difficult. Cognitive rehabilitation helps you better
+        understand these changes, build on your strengths, and develop
+        practical strategies for daily life.
+      </p>
 
-<h2>Who Might Benefit?</h2>
+      <p class="intro">
+        I work with adults experiencing cognitive difficulties related
+        to aging, mild cognitive impairment (MCI), early-stage dementia,
+        Parkinson's disease and other neurological conditions, traumatic
+        brain injury, substance use, and other medical or mental
+        health conditions.
+      </p>
+    </section>
 
-<p>
-  I work with adults experiencing cognitive
-  difficulties related to:
-</p>
+    <section>
+      <h2>Everyday Cognitive Challenges</h2>
 
-<ul>
-  <li>Mild cognitive impairment (MCI)</li>
-  <li>Parkinson's disease and other neurological conditions</li>
-  <li>Traumatic brain injury (TBI)</li>
-  <li>Early-stage dementia</li>
-  <li>Alcohol and other substance use disorders</li>
-  <li>Mental health and chronic medical conditions</li>
-  <li>Age-related cognitive changes</li>
-</ul>
+      <p class="intro">
+        Cognitive rehabilitation may be helpful if you find yourself
+        having difficulty with:
+      </p>
 
-<h2>Areas of Focus</h2>
+      <ul class="assessment-list">
+        <li>Staying focused or following conversations</li>
+        <li>Learning and remembering new information</li>
+        <li>Keeping track of appointments, medications, and tasks</li>
+        <li>Planning, staying organized, or managing daily routines</li>
+        <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
+      </ul>
 
-<ul>
-  <li>
-    <strong>Attention:</strong>
-    Staying focused and managing distractions.
-  </li>
+      <p class="intro">
+        We may also explore how sleep, stress, mood, and physical
+        health influence your cognitive functioning.
+      </p>
+    </section>
 
-  <li>
-    <strong>Learning and memory:</strong>
-    Learning and remembering information.
-  </li>
+    <section>
+      <h2>What to Expect</h2>
 
-  <li>
-    <strong>Prospective memory:</strong>
-    Remembering appointments, medications,
-    and future tasks.
-  </li>
+      <p class="intro">
+        Treatment typically involves 10 individual sessions,
+        with flexibility based on your needs and goals.
+        Together, we may work on:
+      </p>
 
-  <li>
-    <strong>Executive functioning:</strong>
-    Planning, organization, and problem-solving.
-  </li>
-</ul>
+      <ul class="assessment-list">
+        <li>Understanding your cognitive strengths and challenges.</li>
+        <li>Practicing cognitive skills through personalized exercises.</li>
+        <li>Learning strategies and using tools such as calendars and reminders.</li>
+        <li>Recognizing when strategies are needed and adjusting them over time.</li>
+        <li>Setting meaningful goals and applying strategies in everyday life.</li>
+      </ul>
 
-<p>
-  We may also address sleep, fatigue, stress,
-  emotional well-being, and habits that support
-  cognitive health.
-</p>
+      <p class="intro">
+        The emphasis is on everyday functioning rather than
+        performance on cognitive exercises alone.
+      </p>
 
-<h2>What Does Treatment Involve?</h2>
+      <p class="intro">
+        Brief, targeted assessments may be completed before and
+        after treatment to guide our work and track progress.
+        I do not provide comprehensive neuropsychological evaluations.
+      </p>
+    </section>
 
-<p>
-  Treatment typically involves 10 individual
-  sessions, with flexibility based on your
-  needs and goals.
-</p>
+    <section>
+      <h2>My Approach</h2>
 
-<p>
-  Together, we may work on:
-</p>
+      <p class="intro">
+        My approach is informed by Compensatory Cognitive Training
+        (CCT) and
+        <a href="https://www.cogsmart.com/"
+           target="_blank"
+           rel="noopener noreferrer">CogSMART</a>.
+        I have worked as an interventionist on cognitive rehabilitation
+        clinical trials since 2018 and am a co-author of a CCT
+        treatment manual.
+      </p>
 
-<ul>
-  <li>Understanding your cognitive strengths and challenges.</li>
-  <li>Practicing cognitive skills through personalized exercises.</li>
-  <li>Learning strategies and using tools such as calendars, reminders, and checklists.</li>
-  <li>Recognizing when strategies are needed and adjusting them as you go.</li>
-  <li>Setting meaningful goals and applying strategies in everyday life.</li>
-</ul>
+      <p class="intro">
+        Cognitive rehabilitation is a central focus of my
+        <a href="/research">research</a> and clinical work.
+      </p>
 
-<p>
-  The focus is not simply on improving performance
-  on cognitive exercises, but on supporting
-  functioning, independence, and participation
-  in activities that matter to you.
-</p>
+      <p class="intro">
+        Cognitive rehabilitation is typically offered alongside
+        other treatments, such as psychotherapy, occupational
+        therapy, physical therapy, speech-language therapy,
+        and ongoing medical care. When appropriate, I collaborate
+        with other healthcare providers.
+      </p>
+    </section>
 
-<p>
-  Brief, targeted assessments may be completed
-  before and after treatment to guide our work
-  and track progress. I do not provide
-  comprehensive neuropsychological evaluations.
-</p>
+    <section>
+      <h2>Appointments &amp; Fees</h2>
 
-<h2>My Approach</h2>
+      <p>
+        I offer individual cognitive rehabilitation in person at my
+        office in the Sellwood neighborhood of Portland, Oregon,
+        and via telehealth throughout Oregon and Washington.
+      </p>
 
-<p>
-  My approach is informed by Compensatory
-  Cognitive Training (CCT),
-  <a href="https://www.cogsmart.com/">CogSMART</a>,
-  and research on cognitive rehabilitation.
-</p>
+      <p>
+        My standard fee for individual cognitive rehabilitation
+        is $185 per session. I accept select insurance plans
+        and offer private pay services. If I am in network with
+        your insurance plan and the service is covered,
+        I will submit claims directly to your insurer.
+        Coverage for cognitive rehabilitation varies by
+        plan and clinical indication.
+      </p>
 
-<p>
-  I have served as a cognitive rehabilitation
-  interventionist on clinical trials since 2018
-  and am a co-author of a CCT treatment manual.
-  Cognitive rehabilitation is a central focus
-  of my clinical and research work.
-</p>
+      <p>
+        For those using out-of-network benefits, I can provide
+        a superbill for potential reimbursement.
+      </p>
+    </section>
 
-<p>
-  Cognitive rehabilitation is often most
-  appropriately offered alongside other
-  treatments, such as psychotherapy,
-  occupational therapy, physical therapy,
-  speech-language therapy, and ongoing
-  medical care.
-</p>
+    <section id="contact">
+      <h2>Contact</h2>
 
-<p>
-  When appropriate, I can collaborate with
-  your other healthcare providers to support
-  your treatment goals.
-</p>
+      <p>
+        Please reach out via email or phone to schedule a brief call
+        to see whether working together might be a good fit.
+      </p>
 
-<h2>Appointments &amp; Insurance</h2>
+      <p class="contact-details">
+        <strong>Email:</strong>
+        <a href="mailto:drkateshirley@gmail.com">drkateshirley@gmail.com</a><br>
 
-<p>
-  Individual sessions are available in person
-  in the Sellwood neighborhood of Portland,
-  Oregon, and via telehealth throughout
-  Oregon and Washington.
-</p>
+        <strong>Phone:</strong>
+        <a href="tel:+15033958453">503-395-8453</a><br>
 
-<p>
-  My standard fee is $185 per session.
-  I accept select insurance plans and offer
-  private pay services. If I am in network
-  with your insurance plan, I will submit
-  claims directly to your insurer. Coverage
-  for cognitive rehabilitation varies by
-  plan and clinical indication.
-</p>
+        <strong>Psychology Today:</strong>
+        <a href="https://www.psychologytoday.com/us/therapists/kate-shirley-portland-or/1852077"
+           target="_blank"
+           rel="noopener noreferrer">
+          View my profile
+        </a>
+      </p>
 
-<p>
-  For those using out-of-network benefits,
-  I can provide a superbill for potential
-  reimbursement.
-</p>
+      <!-- Psychology Today Verification -->
+      <div class="pt-verification">
+        <a href="https://www.psychologytoday.com/profile/1852077"
+           class="sx-verified-seal"></a>
 
-<p>
-  <a href="/clinical">
-    View practice information and contact me
-  </a>
-  to learn more or schedule an initial consultation.
-</p>
+        <script type="text/javascript"
+          src="https://member.psychologytoday.com/verified-seal.js"
+          data-badge="13"
+          data-id="1852077"
+          data-code="aHR0cHM6Ly93d3cucHN5Y2hvbG9neXRvZGF5LmNvbS9hcGkvdmVyaWZpZWQtc2FsLzEzL3Byb2ZpbGUvMTg1MjA3Nz9jYWxsYmFjaz1zeGNhbGxiYWNr">
+        </script>
+      </div>
+      <!-- End Verification -->
 
-<details>
-  <summary>Research &amp; Further Reading</summary>
+      <p class="privacy-note">
+        Please do not include sensitive or confidential health information
+        in your initial email or voicemail.
+      </p>
 
-  <p>
-    My clinical approach draws on research
-    examining cognitive rehabilitation,
-    compensatory strategies, cognitive
-    awareness, and everyday functioning.
-  </p>
+      <p class="practice-note">
+        My private practice is separate from my clinical and research
+        roles at OHSU and the VA.
+      </p>
 
-  <ul>
-    <li>
-      <a href="https://www.cogsmart.com/">
-        CogSMART: Cognitive rehabilitation resources
-      </a>
-    </li>
+    </section>
 
-    <li>
-      <a href="https://doi.org/10.1682/jrrd.2009.02.0019">
-        Huckans et al. (2010)
-      </a>
-      — Cognitive strategy training.
-    </li>
+  </main>
 
-    <li>
-      <a href="https://doi.org/10.1097/HTR.0000000000000228">
-        Storzbach et al. (2017)
-      </a>
-      — Compensatory cognitive training.
-    </li>
-
-    <li>
-      <a href="/research">
-        Learn more about my research
-      </a>
-    </li>
-  </ul>
-</details>
-
-</main>
-
-<footer>
-  Kate Shirley, PhD | Licensed Psychologist |
-  Oregon &amp; Washington
-</footer>
+  <footer>
+    <a href="https://drkateshirley.com/PrivacyPractices_2026_11.pdf"
+       target="_blank"
+       rel="noopener noreferrer">
+      Notice of Privacy Practices
+    </a>
+  </footer>
 
 </body>
 </html>
