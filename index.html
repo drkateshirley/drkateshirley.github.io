@@ -1,16 +1,20 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Kate Shirley, PhD | Licensed Psychologist in Portland, OR</title>
-  <meta name="description" content="Kate Shirley, PhD is a licensed psychologist in Portland, Oregon, specializing in health psychology, chronic illness, grief, and life transitions.">
-    <link rel="canonical" href="https://drkateshirley.com/">
+
+  <title>Kate Shirley, PhD | Licensed Psychologist in Portland, OR</title>
+
+  <meta name="description" content="Kate Shirley, PhD is a licensed psychologist in Portland, Oregon, offering psychotherapy and cognitive rehabilitation for adults living with neurological conditions, chronic illness, and cognitive changes. In-person care in Portland and telehealth throughout Oregon and Washington.">
+
+  <link rel="canonical" href="https://drkateshirley.com/">
+
   <meta name="keywords" content="Kate Shirley, Kate Shirley PhD, cognitive rehabilitation, substance use, implementation science, Oregon, Brown University, Veterans health, psychotherapy">
   <meta name="author" content="Kate Shirley, Ph.D.">
+
   <meta property="og:title" content="Kate Shirley, Ph.D.">
-  <meta property="og:description" content="Licensed psychologist and clinician-scientist. Research in cognitive rehabilitation, substance use, and health systems.">
+  <meta property="og:description" content="Licensed psychologist and clinician-scientist. Psychotherapy, cognitive rehabilitation, and research in cognition, substance use, and health systems.">
   <meta property="og:url" content="https://drkateshirley.com">
 
   <style>
@@ -84,12 +88,14 @@
       font-size: 0.72em;
       color: var(--muted);
       margin-bottom: 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem 1.2rem;
     }
 
     nav.pages a {
       color: var(--muted);
       border-bottom-color: transparent;
-      margin-right: 1.2rem;
     }
 
     nav.pages a:hover {
@@ -145,11 +151,21 @@
       font-style: italic;
     }
 
+    p + p {
+      margin-top: 1rem;
+    }
+
     .read-more {
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.75em;
       display: inline-block;
       margin-top: 0.8rem;
+    }
+
+    .practice-note {
+      font-size: 0.85rem;
+      color: var(--muted);
+      margin-top: 1.5rem;
     }
 
     /* Mountain road photograph */
@@ -194,15 +210,17 @@
 
   <header>
     <h1>Kate Shirley, Ph.D.</h1>
+
     <p class="tagline">
       Licensed Psychologist and Clinician-Scientist<br>
       Portland, Oregon
     </p>
 
-    <nav class="pages">
-<a href="/" class="current">Home</a>
-<a href="/clinical">Psychotherapy</a>
-<a href="/research">Research</a>
+    <nav class="pages" aria-label="Main navigation">
+      <a href="/" class="current" aria-current="page">Home</a>
+      <a href="/clinical">Psychotherapy</a>
+      <a href="/cognitive-rehabilitation">Cognitive Rehabilitation</a>
+      <a href="/research">Research</a>
     </nav>
   </header>
 
@@ -214,7 +232,14 @@
       living with chronic, progressive, or complex health conditions, as well as care partners and family members
       navigating the impact of illness on their own lives. My work focuses on the psychological and relational
       aspects of health, including changes in functioning, identity, relationships, life transitions, grief and loss,
-      and overall well-being. I am licensed in both OR and WA. 
+      and overall well-being. I am licensed in both OR and WA.
+    </p>
+
+    <p class="intro">
+      In addition to <a href="/clinical">psychotherapy</a>, I offer individual
+      <a href="/cognitive-rehabilitation">cognitive rehabilitation</a>
+      for adults experiencing changes in memory, attention,
+      and everyday functioning.
     </p>
 
     <p class="practice-note">
@@ -240,7 +265,7 @@
       use, and the structural conditions that shape who receives care and when.
     </p>
 
-    <a class="read-more" href="research.html">
+    <a class="read-more" href="/research">
       View research &amp; publications →
     </a>
   </section>
