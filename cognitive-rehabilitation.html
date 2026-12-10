@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -175,6 +176,26 @@
       margin-bottom: 0.4rem;
     }
 
+    .challenges-layout {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      align-items: center;
+      gap: 1.5rem;
+      margin-top: 0.8rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .challenges-layout .assessment-list {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .labyrinth-photo {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
     .contact-details {
       margin-top: 1.5rem;
     }
@@ -206,6 +227,13 @@
       font-family: 'JetBrains Mono', monospace;
       font-size: 0.62em;
       color: var(--muted);
+    }
+
+    @media (max-width: 600px) {
+      .challenges-layout {
+        grid-template-columns: 1fr;
+        gap: 1.2rem;
+      }
     }
 
     @media (max-width: 480px) {
@@ -245,17 +273,17 @@
       <h2>Cognitive Rehabilitation</h2>
 
       <p class="intro">
-Difficulties with memory, attention, and thinking can affect many aspects of everyday life. Cognitive rehabilitation is a personalized treatment approach focused on building skills, developing practical strategies, and helping you do the things that matter most to you.
+        Difficulties with memory, attention, and thinking can affect many aspects of everyday life. Cognitive rehabilitation is a personalized treatment approach focused on building skills, developing practical strategies, and helping you do the things that matter most to you.
       </p>
 
-<p class="intro">
-  I work with adults experiencing cognitive difficulties related to
-  head injuries, aging, mild cognitive impairment, substance use,
-  neurological conditions (such as Parkinson's disease, amyotrophic
-  lateral sclerosis, multiple sclerosis, and stroke), mental health
-  conditions (such as depression and posttraumatic stress disorder),
-  and other medical conditions.
-</p>
+      <p class="intro">
+        I work with adults experiencing cognitive difficulties related to
+        head injuries, aging, mild cognitive impairment, substance use,
+        neurological conditions (such as Parkinson's disease, amyotrophic
+        lateral sclerosis, multiple sclerosis, and stroke), mental health
+        conditions (such as depression and posttraumatic stress disorder),
+        and other medical conditions.
+      </p>
     </section>
 
     <section>
@@ -266,17 +294,29 @@ Difficulties with memory, attention, and thinking can affect many aspects of eve
         having difficulty with:
       </p>
 
-      <ul class="assessment-list">
-        <li>Staying focused or following conversations</li>
-        <li>Learning and remembering new information</li>
-        <li>Keeping track of appointments, medications, and tasks</li>
-        <li>Planning, staying organized, or managing daily routines</li>
-        <li>Solving problems and managing competing demands</li>
-        <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
-      </ul>
+      <div class="challenges-layout">
+
+        <ul class="assessment-list">
+          <li>Staying focused or following conversations</li>
+          <li>Learning and remembering new information</li>
+          <li>Keeping track of appointments, medications, and tasks</li>
+          <li>Planning, staying organized, or managing daily routines</li>
+          <li>Solving problems and managing competing demands</li>
+          <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
+        </ul>
+
+        <img
+          src="/Farm_Labyrinth.png"
+          alt="A winding stone labyrinth in a grassy clearing surrounded by trees and wildflowers"
+          class="labyrinth-photo"
+          loading="lazy"
+          decoding="async"
+        >
+
+      </div>
 
       <p class="intro">
-Cognitive functioning is closely connected to other aspects of your health and well-being. We will take a whole-person approach, considering how sleep, stress, mood, physical health, and daily routines influence your cognition.
+        Cognitive functioning is closely connected to other aspects of your health and well-being. We will take a whole-person approach, considering how sleep, stress, mood, physical health, and daily routines influence your cognition.
       </p>
     </section>
 
@@ -290,16 +330,16 @@ Cognitive functioning is closely connected to other aspects of your health and w
       </p>
 
       <ul class="assessment-list">
-<li>Identifying personal goals and everyday activities that are important to you.</li>
-<li>Strengthening cognitive skills through targeted exercises and practice.</li>
-<li>Learning practical strategies to manage memory, attention, and organizational difficulties.</li>
-<li>Developing personalized tools, routines, and environmental supports.</li>
-<li>Recognizing which strategies work for you and when to use them.</li>
-<li>Practicing and applying these skills in your everyday life.</li>
+        <li>Identifying personal goals and everyday activities that are important to you.</li>
+        <li>Strengthening cognitive skills through targeted exercises and practice.</li>
+        <li>Learning practical strategies to manage memory, attention, and organizational difficulties.</li>
+        <li>Developing personalized tools, routines, and environmental supports.</li>
+        <li>Recognizing which strategies work for you and when to use them.</li>
+        <li>Practicing and applying these skills in your everyday life.</li>
       </ul>
 
       <p class="intro">
-The emphasis is on meaningful improvements in everyday functioning, rather than performance on cognitive exercises alone.
+        The emphasis is on meaningful improvements in everyday functioning, rather than performance on cognitive exercises alone.
       </p>
 
       <p class="intro">
@@ -310,31 +350,30 @@ The emphasis is on meaningful improvements in everyday functioning, rather than 
     </section>
 
     <section>
-      <section>
-  <h2>My Approach</h2>
+      <h2>My Approach</h2>
 
-  <p class="intro">
-    My approach is informed by Compensatory Cognitive Training
-    (CCT) and
-    <a href="https://www.cogsmart.com/"
-       target="_blank"
-       rel="noopener noreferrer">CogSMART</a>.
-    Since 2018, I have worked on clinical trials evaluating these
-    interventions in adults with traumatic brain injury, depression,
-    mild cognitive impairment, substance use disorders, and
-    posttraumatic stress disorder. I am also a co-author of a CCT
-    treatment manual specifically developed for adults with
-    addictions.
-  </p>
+      <p class="intro">
+        My approach is informed by Compensatory Cognitive Training
+        (CCT) and
+        <a href="https://www.cogsmart.com/"
+           target="_blank"
+           rel="noopener noreferrer">CogSMART</a>.
+        Since 2018, I have worked on clinical trials evaluating these
+        interventions in adults with traumatic brain injury, depression,
+        mild cognitive impairment, substance use disorders, and
+        posttraumatic stress disorder. I am also a co-author of a CCT
+        treatment manual specifically developed for adults with
+        addictions.
+      </p>
 
-  <p class="intro">
-    Cognitive rehabilitation is typically offered alongside
-    other treatments, such as psychotherapy, occupational
-    therapy, physical therapy, speech-language therapy,
-    and ongoing medical care. When appropriate, I collaborate
-    with other healthcare providers.
-  </p>
-</section>
+      <p class="intro">
+        Cognitive rehabilitation is typically offered alongside
+        other treatments, such as psychotherapy, occupational
+        therapy, physical therapy, speech-language therapy,
+        and ongoing medical care. When appropriate, I collaborate
+        with other healthcare providers.
+      </p>
+    </section>
 
     <section>
       <h2>Appointments &amp; Fees</h2>
