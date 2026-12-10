@@ -4,42 +4,36 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-  <title>Cognitive Rehabilitation in Portland, OR | Kate Shirley, PhD</title>
+  <title>Health Psychology &amp; Psychotherapy in Portland, OR | Kate Shirley, PhD</title>
 
-  <meta name="description" content="Individual cognitive rehabilitation for memory, attention, and executive functioning in adults with neurological conditions, mild cognitive impairment, Parkinson's disease, brain injury, and other health conditions. Portland, Oregon and telehealth in Oregon and Washington.">
+  <meta name="description" content="Portland clinical psychologist specializing in psychotherapy for neurological conditions, Parkinson's disease, FND, chronic illness, aging, and care partners. Telehealth in Oregon and Washington.">
 
   <meta name="author" content="Kate Shirley, Ph.D.">
   <meta name="robots" content="index, follow">
 
-  <link rel="canonical" href="https://drkateshirley.com/cognitive-rehabilitation">
+  <link rel="canonical" href="https://drkateshirley.com/clinical">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Cognitive Rehabilitation | Kate Shirley, PhD">
-  <meta property="og:description" content="Individual cognitive rehabilitation informed by CCT and CogSMART, with an emphasis on practical strategies and everyday functioning.">
-  <meta property="og:url" content="https://drkateshirley.com/cognitive-rehabilitation">
+  <meta property="og:title" content="Health Psychology &amp; Psychotherapy | Kate Shirley, PhD">
+  <meta property="og:description" content="Psychological care for adults living with neurological conditions, chronic illness, cognitive changes, and other health concerns. Portland, Oregon and telehealth in Oregon and Washington.">
+  <meta property="og:url" content="https://drkateshirley.com/clinical">
   <meta property="og:image" content="https://drkateshirley.com/bwphoto.jpg">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Service",
-    "@id": "https://drkateshirley.com/cognitive-rehabilitation#service",
-    "name": "Individual Cognitive Rehabilitation",
-    "serviceType": "Cognitive rehabilitation",
-    "url": "https://drkateshirley.com/cognitive-rehabilitation",
-    "description": "Individual cognitive rehabilitation informed by Compensatory Cognitive Training and CogSMART, addressing memory, attention, executive functioning, and everyday functioning.",
-    "provider": {
-      "@type": "ProfessionalService",
-      "@id": "https://drkateshirley.com/clinical#practice",
-      "name": "Kate Shirley, Ph.D.",
-      "url": "https://drkateshirley.com/clinical",
-      "telephone": "+1-503-395-8453",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Portland",
-        "addressRegion": "OR",
-        "addressCountry": "US"
-      }
+    "@type": "ProfessionalService",
+    "@id": "https://drkateshirley.com/clinical#practice",
+    "name": "Kate Shirley, Ph.D.",
+    "url": "https://drkateshirley.com/clinical",
+    "image": "https://drkateshirley.com/bwphoto.jpg",
+    "description": "Independent clinical psychology practice specializing in behavioral medicine, neurological conditions, chronic illness, aging, and care partner support.",
+    "telephone": "+1-503-395-8453",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Portland",
+      "addressRegion": "OR",
+      "addressCountry": "US"
     },
     "areaServed": [
       {
@@ -50,6 +44,77 @@
         "@type": "State",
         "name": "Washington"
       }
+    ],
+    "founder": {
+      "@type": "Person",
+      "name": "Kate Shirley",
+      "jobTitle": "Licensed Clinical Psychologist"
+    },
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Psychological Services",
+      "itemListElement": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Individual psychotherapy"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Health psychology and behavioral medicine"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Psychotherapy for Parkinson's disease and movement disorders"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Psychotherapy for functional neurological disorder (FND)"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Psychotherapy for neurological conditions"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Psychotherapy for chronic illness and chronic pain"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Psychological support for aging and cognitive changes"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Care partner and caregiver support"
+          }
+        }
+      ]
+    },
+    "sameAs": [
+      "https://www.psychologytoday.com/us/therapists/kate-shirley-portland-or/1852077",
+      "https://openpathcollective.org/therapist/kate-shirley/"
     ]
   }
   </script>
@@ -163,16 +228,78 @@
       margin-top: 1rem;
     }
 
+    /* About Kate photograph */
+    .about-photo {
+      width: 280px;
+      max-width: 48%;
+      height: auto;
+      float: left;
+      margin: 0.4rem 1.5rem 1rem 0;
+      border-radius: 3px;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    .about-section::after {
+      content: "";
+      display: block;
+      clear: both;
+    }
+
+    /* Full-width ocean photograph */
+    .psychotherapy-photo {
+      display: block;
+      width: 100%;
+      height: 350px;
+      object-fit: cover;
+      object-position: center;
+      border-radius: 3px;
+      margin-top: 1.5rem;
+    }
+
+    .subheading {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72em;
+      font-weight: 500;
+      color: var(--muted);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-top: 1.5rem;
+      margin-bottom: 0.8rem;
+    }
+
     .assessment-list {
       margin-left: 1.4rem;
       font-size: 1.05rem;
       line-height: 1.9;
-      margin-top: 0.8rem;
-      margin-bottom: 1rem;
     }
 
-    .assessment-list li {
-      margin-bottom: 0.4rem;
+    .expertise {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.3rem 0.8rem;
+    }
+
+    .expertise span {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.68em;
+      color: var(--muted);
+    }
+
+    .expertise span::after {
+      content: " —";
+    }
+
+    .expertise span:last-child::after {
+      content: "";
+    }
+
+    .meta {
+      font-family: 'JetBrains Mono', monospace;
+      font-size: 0.72em;
+      color: var(--muted);
+      line-height: 1.9;
     }
 
     .contact-details {
@@ -196,11 +323,6 @@
       margin-top: 1.2rem;
     }
 
-    a:focus-visible {
-      outline: 2px solid var(--muted);
-      outline-offset: 4px;
-    }
-
     footer {
       margin-top: 5rem;
       font-family: 'JetBrains Mono', monospace;
@@ -215,6 +337,19 @@
 
       header {
         margin-bottom: 2.5rem;
+      }
+
+      .about-photo {
+        float: none;
+        display: block;
+        width: 100%;
+        max-width: 300px;
+        margin: 0 auto 1.5rem;
+      }
+
+      .psychotherapy-photo {
+        height: auto;
+        aspect-ratio: 4 / 3;
       }
     }
   </style>
@@ -231,137 +366,168 @@
     </p>
 
     <nav class="pages" aria-label="Main navigation">
-      <a href="index">Home</a>
-      <a href="clinical">Psychotherapy</a>
-      <a href="cognitive-rehabilitation" class="current" aria-current="page">Cognitive Rehabilitation</a>
-      <a href="research">Research</a>
+      <a href="/">Home</a>
+      <a href="/clinical" class="current" aria-current="page">Psychotherapy</a>
+      <a href="/cognitive-rehabilitation">Cognitive Rehabilitation</a>
+      <a href="/research">Research</a>
       <a href="#contact">Contact</a>
     </nav>
   </header>
 
   <main>
 
-    <section>
-      <h2>Cognitive Rehabilitation</h2>
+    <section class="about-section">
+      <h2>About Kate</h2>
+
+      <img
+        src="bwphoto.jpg"
+        alt="Portrait of Kate Shirley, Ph.D., licensed clinical psychologist in Portland, Oregon"
+        class="about-photo"
+        draggable="false"
+      >
 
       <p class="intro">
-        Changes in memory, attention, and thinking can make everyday
-        life more difficult. Cognitive rehabilitation helps you better
-        understand these changes, build on your strengths, and develop
-        practical strategies for daily life.
+        Illness changes more than your body. It can reshape your identity, your
+        relationships, and the future you pictured. Caring for someone carries
+        its own weight. I specialize in working with adults living with chronic
+        or complex health conditions, as well as care partners and family members.
+        Many people come to me while adjusting to a diagnosis, coping with changes
+        in daily life, or finding that anxiety, depression, or grief has become harder to manage.
       </p>
 
       <p class="intro">
-        I work with adults experiencing cognitive difficulties related
-        to aging, mild cognitive impairment (MCI), early-stage dementia,
-        Parkinson's disease and other neurological conditions, traumatic
-        brain injury, substance use, and other medical or mental
-        health conditions.
+        My training at OHSU and Brown University emphasized behavioral
+        medicine, with clinical training in neuropsychology, movement disorders,
+        and geropsychology. My work focuses on the connections between physical
+        health, mental health, relationships, and quality of life. I've worked
+        in medical, rehabilitation, specialty care, and mental health settings,
+        and I continue to work in academic medicine and VA settings alongside
+        my private practice.
       </p>
+
+      <p class="intro">
+        I value the relationship at the center of therapy, and I feel
+        fortunate to accompany people through difficult times. I take
+        time to understand what you're facing and what matters most to
+        you, and we work from there at a pace that fits.
+      </p>
+
     </section>
 
     <section>
-      <h2>Everyday Cognitive Challenges</h2>
+      <h2>Licensure &amp; Training</h2>
+
+      <div class="meta">
+        Licensed Psychologist, Oregon (License #4341)<br>
+        Licensed Psychologist, Washington (License #PY.70160436)<br><br>
+        M.A., Counseling Psychology, Lewis &amp; Clark College<br>
+        Ph.D., Clinical Psychology, Oregon Health &amp; Science University<br>
+        Predoctoral Internship, Warren Alpert Medical School, Brown University<br>
+        Postdoctoral Fellowship, Warren Alpert Medical School, Brown University
+      </div>
+    </section>
+
+    <section class="psychotherapy-section">
+      <h2>Psychotherapy &amp; Health Psychology</h2>
 
       <p class="intro">
-        Cognitive rehabilitation may be helpful if you find yourself
-        having difficulty with:
+        My approach is collaborative, trauma-informed, and grounded in evidence-based
+        practices. I draw from cognitive-behavioral, Acceptance and
+        Commitment Therapy (ACT), psychodynamic, and relational
+        approaches, depending on each person's needs and goals.
+      </p>
+
+      <img
+        src="ocean.jpg"
+        alt="Ocean beneath an overcast sky"
+        class="psychotherapy-photo"
+        loading="lazy"
+      >
+    </section>
+
+    <section id="clinical-focus">
+      <h2>Clinical Focus</h2>
+
+      <p class="intro">
+        My practice focuses on the psychological and emotional aspects
+        of living with neurological, chronic, complex, and progressive
+        health conditions. Psychotherapy may address depression, anxiety,
+        grief, adjustment to diagnosis, changes in identity and independence,
+        and the impact of illness on relationships and daily life.
+      </p>
+
+      <p class="intro">
+        Areas of focus include:
       </p>
 
       <ul class="assessment-list">
-        <li>Staying focused or following conversations</li>
-        <li>Learning and remembering new information</li>
-        <li>Keeping track of appointments, medications, and tasks</li>
-        <li>Planning, staying organized, or managing daily routines</li>
-        <li>Managing mental fatigue or feeling cognitively overwhelmed</li>
+
+        <li id="movement-disorders">
+          <strong>Parkinson's disease and other movement disorders:</strong>
+          Parkinson's disease, essential tremor, dystonia, Huntington's disease,
+          and atypical parkinsonian conditions
+        </li>
+
+        <li id="neurological-conditions">
+          <strong>Other neurological conditions:</strong>
+          Functional neurological disorder (FND), traumatic brain injury,
+          multiple sclerosis, amyotrophic lateral sclerosis (ALS),
+          epilepsy, and stroke
+        </li>
+
+        <li id="cognitive-health">
+          <strong>Aging and cognitive changes:</strong>
+          Mild cognitive impairment and dementia, including
+          Alzheimer's, vascular, Lewy body, and frontotemporal dementias
+        </li>
+
+        <li id="serious-illness">
+          <strong>Cancer and other serious illness:</strong>
+          At any stage, from new diagnosis through survivorship
+          or advanced disease
+        </li>
+
+        <li id="chronic-illness">
+          <strong>Chronic pain and complex medical conditions:</strong>
+          Persistent pain, long COVID, and autoimmune conditions
+        </li>
+
+        <li id="care-partners">
+          <strong>Care partners and family members:</strong>
+          Joining sessions with the person you support or meeting on your
+          own, with room to focus on your own well-being, changing
+          relationships, and what you're carrying
+        </li>
+
       </ul>
-
-      <p class="intro">
-        We may also explore how sleep, stress, mood, and physical
-        health influence your cognitive functioning.
-      </p>
-    </section>
-
-    <section>
-      <h2>What to Expect</h2>
-
-      <p class="intro">
-        Treatment typically involves 10 individual sessions,
-        with flexibility based on your needs and goals.
-        Together, we may work on:
-      </p>
-
-      <ul class="assessment-list">
-        <li>Understanding your cognitive strengths and challenges.</li>
-        <li>Practicing cognitive skills through personalized exercises.</li>
-        <li>Learning strategies and using tools such as calendars and reminders.</li>
-        <li>Recognizing when strategies are needed and adjusting them over time.</li>
-        <li>Setting meaningful goals and applying strategies in everyday life.</li>
-      </ul>
-
-      <p class="intro">
-        The emphasis is on everyday functioning rather than
-        performance on cognitive exercises alone.
-      </p>
-
-      <p class="intro">
-        Brief, targeted assessments may be completed before and
-        after treatment to guide our work and track progress.
-        I do not provide comprehensive neuropsychological evaluations.
-      </p>
-    </section>
-
-    <section>
-      <h2>My Approach</h2>
-
-      <p class="intro">
-        My approach is informed by Compensatory Cognitive Training
-        (CCT) and
-        <a href="https://www.cogsmart.com/"
-           target="_blank"
-           rel="noopener noreferrer">CogSMART</a>.
-        I have worked as an interventionist on cognitive rehabilitation
-        clinical trials since 2018 and am a co-author of a CCT
-        treatment manual.
-      </p>
-
-      <p class="intro">
-        Cognitive rehabilitation is a central focus of my
-        <a href="research">research</a> and clinical work.
-      </p>
-
-      <p class="intro">
-        Cognitive rehabilitation is typically offered alongside
-        other treatments, such as psychotherapy, occupational
-        therapy, physical therapy, speech-language therapy,
-        and ongoing medical care. When appropriate, I collaborate
-        with other healthcare providers.
-      </p>
     </section>
 
     <section>
       <h2>Appointments &amp; Fees</h2>
 
       <p>
-        I offer individual cognitive rehabilitation in person at my
-        office in the Sellwood neighborhood of Portland, Oregon,
-        and via telehealth throughout Oregon and Washington.
+        I offer individual psychotherapy in person at my office in the
+        Sellwood neighborhood of Portland, Oregon, and via telehealth
+        throughout Oregon and Washington.
       </p>
 
       <p>
-        My standard fee for individual cognitive rehabilitation
-        is $185 per session. I accept select insurance plans
-        and offer private pay services. If I am in network with
-        your insurance plan and the service is covered,
-        I will submit claims directly to your insurer.
-        Coverage for cognitive rehabilitation varies by
-        plan and clinical indication.
+        My standard fee for individual psychotherapy is $185 per session.
+        I accept select insurance plans and offer private pay services.
+        If I am in network with your insurance plan, I will submit claims
+        directly to your insurer. For those using out-of-network benefits,
+        I can provide a superbill for potential reimbursement.
       </p>
 
       <p>
-        For those using out-of-network benefits, I can provide
-        a superbill for potential reimbursement.
+        I reserve a limited number of reduced-fee appointments for
+        individuals with financial need. Please visit my
+        <a href="https://openpathcollective.org/therapist/kate-shirley/"
+           target="_blank"
+           rel="noopener noreferrer">Open Path profile</a>
+        for current reduced-fee availability.
       </p>
+
     </section>
 
     <section id="contact">
