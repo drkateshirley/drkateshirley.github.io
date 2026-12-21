@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -228,10 +229,9 @@
       margin-top: 1rem;
     }
 
-    /* About Kate photograph */
     .about-photo {
-      width: 280px;
-      max-width: 48%;
+      width: 220px;
+      max-width: 40%;
       height: auto;
       float: left;
       margin: 0.4rem 1.5rem 1rem 0;
@@ -247,52 +247,18 @@
       clear: both;
     }
 
-    /* Full-width ocean photograph */
-    .psychotherapy-photo {
-      display: block;
-      width: 100%;
-      height: 350px;
-      object-fit: cover;
-      object-position: center;
-      border-radius: 3px;
-      margin-top: 1.5rem;
-    }
-
-    .subheading {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.72em;
-      font-weight: 500;
-      color: var(--muted);
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-top: 1.5rem;
-      margin-bottom: 0.8rem;
-    }
-
     .assessment-list {
       margin-left: 1.4rem;
       font-size: 1.05rem;
-      line-height: 1.9;
+      line-height: 1.8;
     }
 
-    .expertise {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.3rem 0.8rem;
+    .assessment-list li {
+      margin-bottom: 0.65rem;
     }
 
-    .expertise span {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 0.68em;
-      color: var(--muted);
-    }
-
-    .expertise span::after {
-      content: " —";
-    }
-
-    .expertise span:last-child::after {
-      content: "";
+    .assessment-list li:last-child {
+      margin-bottom: 0;
     }
 
     .meta {
@@ -343,13 +309,8 @@
         float: none;
         display: block;
         width: 100%;
-        max-width: 300px;
+        max-width: 260px;
         margin: 0 auto 1.5rem;
-      }
-
-      .psychotherapy-photo {
-        height: auto;
-        aspect-ratio: 4 / 3;
       }
     }
   </style>
@@ -376,42 +337,122 @@
 
   <main>
 
+    <section class="psychotherapy-section">
+      <h2>Psychotherapy</h2>
+
+      <p class="intro">
+        I am a clinical psychologist with specialized training in health
+        psychology and behavioral medicine. I work primarily with adults
+        living with neurological conditions and other chronic or complex
+        medical conditions, as well as their care partners and family members.
+      </p>
+
+      <p class="intro">
+        Many of the people I work with are adjusting to a new diagnosis or
+        living with a condition that has changed over time. Therapy offers
+        an opportunity to talk about these experiences and consider how to
+        move forward in ways that feel meaningful to you. Our work may also
+        address depression, anxiety, or grief, whether or not these concerns
+        are directly related to your health.
+      </p>
+    </section>
+
+    <section id="clinical-focus">
+      <h2>Areas of Clinical Focus</h2>
+
+      <ul class="assessment-list">
+
+        <li id="movement-disorders">
+          <strong>Parkinson's disease and other movement disorders:</strong>
+          Parkinson's disease, essential tremor, dystonia, Huntington's disease,
+          and atypical parkinsonian conditions.
+        </li>
+
+        <li id="neurological-conditions">
+          <strong>Other neurological conditions:</strong>
+          Functional neurological disorder (FND), traumatic brain injury,
+          multiple sclerosis, amyotrophic lateral sclerosis (ALS),
+          epilepsy, and stroke.
+        </li>
+
+        <li id="cognitive-health">
+          <strong>Aging and cognitive changes:</strong>
+          Mild cognitive impairment and dementia, including Alzheimer's,
+          vascular, Lewy body, and frontotemporal dementias.
+        </li>
+
+        <li id="serious-illness">
+          <strong>Cancer and other serious illness:</strong>
+          At any stage, from initial diagnosis through survivorship
+          or advanced disease.
+        </li>
+
+        <li id="chronic-illness">
+          <strong>Chronic pain and complex medical conditions:</strong>
+          Persistent pain, long COVID, and autoimmune conditions.
+        </li>
+
+        <li id="care-partners">
+          <strong>Care partners and family members:</strong>
+          Individual psychotherapy or participation in sessions with
+          the person you support. Therapy can provide space to attend
+          to your own well-being and explore how caregiving has
+          affected your life.
+        </li>
+
+      </ul>
+    </section>
+
+    <section>
+      <h2>My Approach</h2>
+
+      <p class="intro">
+        I approach psychotherapy with curiosity and an appreciation for
+        the complexity of each person's life. I value the relationship
+        at the center of therapy, and I feel fortunate to accompany
+        people through difficult times.
+      </p>
+
+      <p class="intro">
+        My clinical training is grounded in cognitive-behavioral and
+        existential-humanistic approaches. I also draw from Acceptance
+        and Commitment Therapy (ACT) and psychodynamic perspectives.
+        How we work together depends on what brings you to therapy
+        and what you hope to get out of it.
+      </p>
+
+      <p class="intro">
+        For individuals experiencing cognitive difficulties, I can
+        incorporate compensatory strategies into psychotherapy to
+        support everyday functioning and help make our work together
+        more accessible.
+      </p>
+    </section>
+
     <section class="about-section">
-      <h2>About Kate</h2>
+      <h2>About Me</h2>
 
       <img
         src="bwphoto.jpg"
         alt="Portrait of Kate Shirley, Ph.D., licensed clinical psychologist in Portland, Oregon"
         class="about-photo"
         draggable="false"
+        loading="lazy"
       >
 
       <p class="intro">
-        Illness changes more than your body. It can reshape your identity, your
-        relationships, and the future you pictured. Caring for someone carries
-        its own weight. I specialize in working with adults living with chronic
-        or complex health conditions, as well as care partners and family members.
-        Many people come to me while adjusting to a diagnosis, coping with changes
-        in daily life, or finding that anxiety, depression, or grief has become harder to manage.
+        I completed my doctoral training in clinical psychology at
+        Oregon Health &amp; Science University and my clinical internship
+        and postdoctoral fellowship at Brown University. My training
+        included clinical work in neuropsychology, movement disorders,
+        behavioral medicine, and geropsychology.
       </p>
 
       <p class="intro">
-        My training at OHSU and Brown University emphasized behavioral
-        medicine, with clinical training in neuropsychology, movement disorders,
-        and geropsychology. My work focuses on the connections between physical
-        health, mental health, relationships, and quality of life. I've worked
-        in medical, rehabilitation, specialty care, and mental health settings,
-        and I continue to work in academic medicine and VA settings alongside
-        my private practice.
+        Alongside my private practice, I continue to work in academic
+        medicine and VA research settings. My research focuses on
+        cognitive rehabilitation and improving access to care.
       </p>
-
-      <p class="intro">
-        I value the relationship at the center of therapy, and I feel
-        fortunate to accompany people through difficult times. I take
-        time to understand what you're facing and what matters most to
-        you, and we work from there at a pace that fits.
-      </p>
-
     </section>
 
     <section>
@@ -427,93 +468,25 @@
       </div>
     </section>
 
-    <section class="psychotherapy-section">
-      <h2>Psychotherapy &amp; Health Psychology</h2>
-
-      <p class="intro">
-        My approach is collaborative, trauma-informed, and grounded in evidence-based
-        practices. I draw from cognitive-behavioral, Acceptance and
-        Commitment Therapy (ACT), psychodynamic, and relational
-        approaches, depending on each person's needs and goals.
-      </p>
-
-      <img
-        src="ocean.jpg"
-        alt="Ocean beneath an overcast sky"
-        class="psychotherapy-photo"
-        loading="lazy"
-      >
-    </section>
-
-    <section id="clinical-focus">
-      <h2>Clinical Focus</h2>
-
-      <p class="intro">
-        My practice focuses on the psychological and emotional aspects
-        of living with neurological, chronic, complex, and progressive
-        health conditions. Psychotherapy may address depression, anxiety,
-        grief, adjustment to diagnosis, changes in identity and independence,
-        and the impact of illness on relationships and daily life.
-      </p>
-
-      <p class="intro">
-        Areas of focus include:
-      </p>
-
-      <ul class="assessment-list">
-
-        <li id="movement-disorders">
-          <strong>Parkinson's disease and other movement disorders:</strong>
-          Parkinson's disease, essential tremor, dystonia, Huntington's disease,
-          and atypical parkinsonian conditions
-        </li>
-
-        <li id="neurological-conditions">
-          <strong>Other neurological conditions:</strong>
-          Functional neurological disorder (FND), traumatic brain injury,
-          multiple sclerosis, amyotrophic lateral sclerosis (ALS),
-          epilepsy, and stroke
-        </li>
-
-        <li id="cognitive-health">
-          <strong>Aging and cognitive changes:</strong>
-          Mild cognitive impairment and dementia, including
-          Alzheimer's, vascular, Lewy body, and frontotemporal dementias
-        </li>
-
-        <li id="serious-illness">
-          <strong>Cancer and other serious illness:</strong>
-          At any stage, from new diagnosis through survivorship
-          or advanced disease
-        </li>
-
-        <li id="chronic-illness">
-          <strong>Chronic pain and complex medical conditions:</strong>
-          Persistent pain, long COVID, and autoimmune conditions
-        </li>
-
-        <li id="care-partners">
-          <strong>Care partners and family members:</strong>
-          Joining sessions with the person you support or meeting on your
-          own, with room to focus on your own well-being, changing
-          relationships, and what you're carrying
-        </li>
-
-      </ul>
-    </section>
-
     <section>
       <h2>Appointments &amp; Fees</h2>
 
       <p>
-        I offer individual psychotherapy in person at my office in the
-        Sellwood neighborhood of Portland, Oregon, and via telehealth
-        throughout Oregon and Washington.
+        I maintain a small private practice alongside my academic and
+        research work. I offer in-person and virtual appointments on
+        Saturdays and virtual appointments on Monday evenings.
       </p>
 
       <p>
-        My standard fee for individual psychotherapy is $185 per session.
-        I accept select insurance plans and offer private pay services.
+        My office is located in the Sellwood neighborhood of Portland,
+        up one flight of stairs. Telehealth is available throughout
+        Oregon and Washington.
+      </p>
+
+      <p>
+        Individual psychotherapy sessions are typically 55 minutes unless
+        otherwise arranged. My standard fee is $185 per session.
+        I accept Original Medicare and select commercial insurance plans.
         If I am in network with your insurance plan, I will submit claims
         directly to your insurer. For those using out-of-network benefits,
         I can provide a superbill for potential reimbursement.
@@ -534,8 +507,10 @@
       <h2>Contact</h2>
 
       <p>
-        Please reach out via email or phone to schedule a brief call
-        to see whether working together might be a good fit.
+        If you are interested in working together, please reach out
+        by email or phone. We can arrange a brief introductory call
+        to discuss what you are looking for and whether my practice
+        might be a good fit.
       </p>
 
       <p class="contact-details">
