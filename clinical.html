@@ -229,22 +229,32 @@
       margin-top: 1rem;
     }
 
+    .about-layout {
+      display: grid;
+      grid-template-columns: 200px minmax(0, 1fr);
+      gap: 1.5rem;
+      align-items: start;
+    }
+
     .about-photo {
-      width: 220px;
-      max-width: 40%;
+      display: block;
+      width: 100%;
       height: auto;
-      float: left;
-      margin: 0.4rem 1.5rem 1rem 0;
       border-radius: 3px;
       user-select: none;
       -webkit-user-select: none;
       -webkit-user-drag: none;
     }
 
-    .about-section::after {
-      content: "";
-      display: block;
-      clear: both;
+    @media (max-width: 600px) {
+      .about-layout {
+        grid-template-columns: 1fr;
+      }
+
+      .about-photo {
+        max-width: 240px;
+        margin: 0 auto;
+      }
     }
 
     .assessment-list {
@@ -303,14 +313,6 @@
 
       header {
         margin-bottom: 2.5rem;
-      }
-
-      .about-photo {
-        float: none;
-        display: block;
-        width: 100%;
-        max-width: 260px;
-        margin: 0 auto 1.5rem;
       }
     }
   </style>
@@ -403,61 +405,67 @@
       </ul>
     </section>
 
-<section>
-  <h2>My Approach</h2>
+    <section>
+      <h2>My Approach</h2>
 
-  <p class="intro">
-    I approach psychotherapy with curiosity and an appreciation for
-    the complexity of each person's life. I value the relationship
-    at the center of therapy, and I feel fortunate to accompany
-    people through difficult times.
-  </p>
+      <p class="intro">
+        I approach psychotherapy with curiosity and an appreciation for
+        the complexity of each person's life. I value the relationship
+        at the center of therapy, and I feel fortunate to accompany
+        people through difficult times.
+      </p>
 
-  <p class="intro">
-    My clinical training is grounded in cognitive-behavioral and
-    existential-humanistic approaches. I also draw from Acceptance
-    and Commitment Therapy (ACT) and psychodynamic perspectives.
-    How we work together depends on what brings you to therapy
-    and what you hope to get out of it.
-  </p>
+      <p class="intro">
+        My clinical training is grounded in cognitive-behavioral and
+        existential-humanistic approaches. I also draw from Acceptance
+        and Commitment Therapy (ACT) and psychodynamic perspectives.
+        How we work together depends on what brings you to therapy
+        and what you hope to get out of it.
+      </p>
 
-  <p class="intro">
-    For individuals experiencing cognitive difficulties, I can
-    incorporate compensatory strategies into psychotherapy to
-    support everyday functioning and help make our work together
-    more accessible.
-  </p>
+      <p class="intro">
+        For individuals experiencing cognitive difficulties, I can
+        incorporate compensatory strategies into psychotherapy to
+        support everyday functioning and help make our work together
+        more accessible.
+      </p>
 
-  <p class="intro">
-    With your permission, I am happy to collaborate with other
-    members of your healthcare team to support continuity of care.
-  </p>
-</section>
+      <p class="intro">
+        With your permission, I am happy to collaborate with other
+        members of your healthcare team to support continuity of care.
+      </p>
+    </section>
 
     <section class="about-section">
       <h2>About Me</h2>
 
-      <img
-        src="bwphoto.jpg"
-        alt="Portrait of Kate Shirley, Ph.D., licensed clinical psychologist in Portland, Oregon"
-        class="about-photo"
-        draggable="false"
-        loading="lazy"
-      >
+      <div class="about-layout">
 
-      <p class="intro">
-        I completed my doctoral training in clinical psychology at
-        Oregon Health &amp; Science University and my clinical internship
-        and postdoctoral fellowship at Brown University. My training
-        included clinical work in neuropsychology, movement disorders,
-        behavioral medicine, and geropsychology.
-      </p>
+        <img
+          src="bwphoto.jpg"
+          alt="Portrait of Kate Shirley, Ph.D., licensed clinical psychologist in Portland, Oregon"
+          class="about-photo"
+          draggable="false"
+          loading="lazy"
+        >
 
-      <p class="intro">
-        Alongside my private practice, I continue to work in academic
-        medicine and VA research settings. My research focuses on
-        cognitive rehabilitation and improving access to care.
-      </p>
+        <div>
+          <p class="intro">
+            I completed my doctoral training in clinical psychology at
+            Oregon Health &amp; Science University and my clinical internship
+            and postdoctoral fellowship at Brown University. My training
+            included clinical work in neuropsychology, movement disorders,
+            behavioral medicine, and geropsychology.
+          </p>
+
+          <p class="intro">
+            Alongside my private practice, I continue to work in academic
+            medicine and VA research settings. My research focuses on
+            cognitive rehabilitation and improving access to care.
+          </p>
+        </div>
+
+      </div>
     </section>
 
     <section>
